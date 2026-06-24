@@ -1,0 +1,142 @@
+/* === Base Theme Colors === */
+:root {
+    --primary: #4CAF50;
+    --primary-dark: #388E3C;
+    --background: #f3fdf5;
+    --text: #2e2e2e;
+    --error: #e74c3c;
+    --success-bg: #e6f4ea;
+    --error-bg: #fdecea;
+}
+
+/* === General Page Styling === */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+main {
+    max-width: 700px;
+    margin: 3rem auto;
+    background: #ffffff;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* === Typography === */
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--primary-dark);
+}
+
+h2 {
+    margin-top: 2rem;
+    font-size: 1.3rem;
+    color: var(--primary-dark);
+}
+
+/* === Form Layout === */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.row input,
+.row select {
+    flex: 1;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    background-color: #f9fff8;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.row input:focus,
+.row select:focus {
+    border-color: var(--primary);
+    background-color: #ffffff;
+    outline: none;
+}
+
+/* === Card Form === */
+#cardForm {
+    margin-top: 1rem;
+    display: none;
+    flex-direction: column;
+}
+
+#cardForm input {
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #f9fff8;
+}
+
+/* === Submit Button === */
+button[type="submit"] {
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    align-self: flex-end;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--primary-dark);
+}
+
+/* === Messages === */
+.success-message {
+    background-color: var(--success-bg);
+    color: var(--primary-dark);
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-left: 5px solid var(--primary);
+    border-radius: 4px;
+}
+
+.error-message {
+    background-color: var(--error-bg);
+    color: var(--error);
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    border-left: 5px solid var(--error);
+    border-radius: 4px;
+}
+
+/* === Invalid Fields === */
+.invalid {
+    border-color: var(--error) !important;
+    background-color: #fff5f5;
+}
+
+/* === Responsive === */
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+    }
+
+    button[type="submit"] {
+        width: 100%;
+    }
+}

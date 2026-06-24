@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.success-message {
+    color: #155724;
+    background-color: #d4edda;
+    padding: 10px;
+    margin: 10px auto;
+    text-align: center;
+    border-radius: 5px;
+    width: 90%;
+    max-width: 600px;
+}
+
+.cos-table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+.cos-table th, .cos-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.cos-table th {
+    background-color: #043d1d;
+    color: white;
+}
+
+.cos-table img {
+    max-width: 80px;
+    height: auto;
+}
+
+input[type="number"] {
+    width: 50px;
+    text-align: center;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+h2 {
+    text-align: right;
+    margin-right: 5%;
+    font-size: 1.5rem;
+}
+.cart-summary {
+    max-width: 420px;
+    margin: 35px auto;
+    text-align: center;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.cart-summary h2 {
+    text-align: center;
+    margin: 0 0 20px 0;
+    font-size: 1.6rem;
+    color: #222;
+}
+
+.checkout-btn {
+    background-color: #043d1d;
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: bold;
+}
+
+.checkout-btn:hover {
+    background-color: #066b31;
+}
+.cart-summary {
+    width: 90%;
+    max-width: 450px;
+    margin: 30px auto 50px auto;
+    text-align: center;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.cart-summary h2 {
+    text-align: center;
+    margin: 0 0 20px 0;
+}
+
+.cart-summary form {
+    text-align: center;
+}
+
+.checkout-btn {
+    display: inline-block;
+    background-color: #043d1d;
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.checkout-btn:hover {
+    background-color: #066b31;
+}

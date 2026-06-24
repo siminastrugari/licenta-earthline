@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    color: #ffffff;
+    line-height: 1.6;
+    padding: 20px;
+}
+h1, h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.order-info {
+    width: 80%;
+    margin: 0 auto 30px auto;
+    padding: 20px;
+    background-color: rgba(117, 159, 125, 0.8);
+    border: 1px solid #ddd;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    border-radius: 4px;
+}
+
+.order-info p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+
+.order-info form {
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.order-info label.status-label {
+    margin-right: 10px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.order-info select {
+    padding: 6px 10px;
+    font-size: 16px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+.order-info button {
+    padding: 6px 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 3px;
+    background-color: #7c1313;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.order-info button:hover {
+    background-color: #213925;
+}
+
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: rgba(155, 200, 164, 0.8);
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+table th, table td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    text-align: left;
+    font-size: 15px;
+}
+
+table th {
+    background-color: #5e7e6c;
+    color: #151415;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #43804d;
+}
+
+
+.back-link {
+    display: block;
+    text-align: center;
+    margin: 30px auto;
+    font-size: 16px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    color: #7c1313;
+}
+.success-message {
+    text-align: center;
+    color: #28a745;
+    font-weight: bold;
+    margin-bottom: 20px;
+}

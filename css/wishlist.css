@@ -1,0 +1,94 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.wishlist-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
+
+.wishlist-card {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    padding: 15px;
+}
+
+.wishlist-image img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.wishlist-info {
+    margin-left: 20px;
+    flex-grow: 1;
+}
+
+.product-title {
+    font-size: 1.2rem;
+    color: #333;
+    margin: 0 0 5px;
+}
+
+.product-price {
+    font-size: 1.1rem;
+    color: #777;
+    margin: 0 0 10px;
+}
+
+.wishlist-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.inline-form {
+    display: inline-block;
+}
+
+.add-btn, .delete-btn {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.add-btn {
+    background-color: #007bff;
+    color: #fff;
+}
+
+.add-btn:hover {
+    background-color: #0056b3;
+}
+
+.delete-btn {
+    background-color: #ff4d4d;
+    color: #fff;
+}
+
+.delete-btn:hover {
+    background-color: #cc0000;
+}
+
+.success-message {
+    display: none;
+    background-color: #d4edda;
+    color: #155724;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #c3e6cb;
+    border-radius: 4px;
+    text-align: center;
+}

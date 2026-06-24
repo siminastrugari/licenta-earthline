@@ -1,0 +1,132 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: rgba(35, 48, 38, 0.8);
+    color: white;
+    padding: 20px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+header .dashboard-btn {
+    position: absolute;
+    right: 20px;
+    background: #134e20;
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease-in-out;
+}
+
+header .dashboard-btn:hover {
+    background: #213925;
+}
+
+
+a[href="admin_adauga_produs.php"] {
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 10px 15px;
+    font-size: 18px;
+    background: #043d1d;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s ease-in-out;
+    text-align: center;
+}
+
+a[href="admin_adauga_produs.php"]:hover {
+    background: #7c1313;
+}
+
+table {
+    width: 90%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #043d1d;
+    color: white;
+}
+
+td {
+    color: #555;
+}
+
+tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+td a {
+    text-decoration: none;
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 5px;
+    transition: background 0.3s ease-in-out;
+}
+
+td a:first-child {
+    background: #f1c40f;
+    color: black;
+}
+
+td a:first-child:hover {
+    background: #d4ac0d;
+}
+
+td a:last-child {
+    background: #e74c3c;
+    color: white;
+}
+
+td a:last-child:hover {
+    background: #c0392b;
+}
+
+@media (max-width: 768px) {
+    table {
+        width: 100%;
+    }
+
+    th, td {
+        padding: 10px;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header .dashboard-btn {
+        position: static;
+        margin-top: 10px;
+    }
+}

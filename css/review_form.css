@@ -1,0 +1,106 @@
+/* review_form.css */
+
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page Title */
+h3 {
+    text-align: center;
+    margin-top: 30px;
+    color: #444;
+}
+
+/* Review Form Container */
+.review-form {
+    max-width: 500px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Labels */
+.review-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Textarea (and any select) styling */
+.review-form textarea,
+.review-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Submit Button Styling */
+.review-form button {
+    display: block;
+    width: 100%;
+    background-color: #007BFF;
+    color: #fff;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.review-form button:hover {
+    background-color: #0056b3;
+}
+
+/* STAR RATING STYLES */
+.star-rating {
+    /* Keep the highest star on the left by using RTL.
+       If you want the first star (value=1) on the left, remove or set direction: ltr; */
+    direction: rtl;
+    display: inline-flex;        /* Ensures stars line up in a row */
+    margin-bottom: 15px;
+    /* Optional: center them if desired */
+    /* justify-content: center; */
+}
+
+/* Each label is inline so stars appear side by side */
+.star-rating label {
+    display: inline-block;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Hide radio buttons */
+.star-rating input[type="radio"] {
+    display: none;
+}
+
+/* Show a gray star by default via the ::before pseudo-element */
+.star-rating label::before {
+    content: "\2605";            /* Unicode star character (★) */
+    color: #ccc;                 /* Unselected (gray) star color */
+    font-size: 2rem;            /* Adjust star size as needed */
+    margin: 0 3px;
+}
+
+/* On hover, turn the hovered star and all to its left gold */
+.star-rating label:hover,
+.star-rating label:hover ~ label::before {
+    color: #ffca08;
+}
+
+/* When a star is checked, turn that star and all to its left gold */
+.star-rating input[type="radio"]:checked ~ label::before {
+    color: #ffca08;
+}

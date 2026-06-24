@@ -1,0 +1,70 @@
+.homepage {
+    background: linear-gradient(to bottom, rgba(51,92,58,0.8), rgba(35,48,38,0.8)), url('images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 4rem 2rem;
+    text-align: center;
+    color: #fff;
+}
+
+.homepage h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    background-color: #2a7a47;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.latest-articles {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.articles-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.article-preview {
+    background: #f9f9f9;
+    padding: 15px;
+    flex: 1 1 calc(33.333% - 20px);
+    box-sizing: border-box;
+    min-width: 250px;
+    border-radius: 5px;
+}
+
+.article-preview img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.article-preview h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.article-preview p {
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.article-preview a {
+    color: #2a7a47;
+    font-weight: bold;
+    text-decoration: none;
+}
+.article-preview a:hover {
+    text-decoration: underline;
+}
